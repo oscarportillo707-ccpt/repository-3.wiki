@@ -1,12 +1,12 @@
 # # Ejercicio 1:
 # # Sistema de clasificación de paquetes de envío.
-# #
+
 # # El programa trabaja con etiquetas con formato:
 # # AÑO-CATEGORIA-PAIS
-# #
+
 # # Ejemplo:
 # # 2024-TECNOLOGIA-SV
-#
+
 # Funciones del programa:
 # - Solicitar una etiqueta.
 # - Validar la entrada.
@@ -17,16 +17,16 @@
 
 # Esta función extrae la categoría de la etiqueta.
 # Se usa split("-") para dividir el texto en partes.
-#
+
 # Ejemplo:
 # "2024-TECNOLOGIA-SV"
-#
+
 # Resultado:
 # ["2024", "TECNOLOGIA", "SV"]
-#
+
 # Luego se obtiene la posición [1],
 # que corresponde a la categoría.
-#
+
 # [:] representa slicing y significa:
 # tomar todos los caracteres.
 def extraerCategoria(etiqueta):
@@ -39,18 +39,18 @@ def extraerCategoria(etiqueta):
 
 
 # Esta función clasifica la ruta del paquete.
-#
+
 # Se utiliza un operador ternario.
-#
+
 # Sintaxis:
 # valor_si_true if condicion else valor_si_false
-#
+
 # endswith("SV")
 # verifica si la etiqueta termina en SV.
-#
+
 # Si termina en SV:
 # Ruta Local
-#
+
 # Si no:
 # Ruta Internacional
 def clasificarRuta(etiqueta):
@@ -61,7 +61,7 @@ def clasificarRuta(etiqueta):
 
 
 # Función principal del programa.
-#
+
 # Controla el menú y el flujo general.
 def main():
 
@@ -83,10 +83,10 @@ def main():
             etiqueta = input("Ingrese la etiqueta de rastreo: ")
 
             # Validación de seguridad.
-            #
+            
             # "" representa una cadena vacía.
             # None representa un valor nulo.
-            #
+            
             # Si ocurre alguna de las dos,
             # el programa muestra error y finaliza.
             if etiqueta == "" or etiqueta is None:
@@ -102,10 +102,10 @@ def main():
 
             # len(partes) cuenta cuántos elementos
             # tiene la lista.
-            #
+            
             # El formato correcto debe tener:
             # [AÑO, CATEGORIA, PAIS]
-            #
+            
             # Es decir:
             # exactamente 3 partes.
             if len(partes) != 3:
